@@ -15,5 +15,6 @@ __pycache__/
 ~$*.xlsx
 discussion.docx
 check_env.py
+reports/SQL_Project_Reference_Guide.md
 .DS_Store
 Thumbs.db
