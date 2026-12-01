@@ -1,0 +1,19 @@
+# Virtual environment
+olist_env/
+
+# Raw dataset archive and large raw CSVs (available on Kaggle: Olist Brazilian E-Commerce)
+archive.zip
+data/raw/
+
+# Jupyter & Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Temporary Office / OS / scratch files
+~$*.docx
+~$*.xlsx
+discussion.docx
+check_env.py
+.DS_Store
+Thumbs.db
